@@ -30,6 +30,14 @@ Aqui ficam as **aulas, exercícios e projetos** que faço na formação Full Sta
 
 A ideia é documentar minha evolução de forma transparente, do HTML/CSS básico até o back-end com Node.js, e o conteúdo cresce conforme avanço no curso.
 
+## 🚀 Projetos
+
+| Projeto | Descrição | Links |
+|---|---|---|
+| **MyFinance** | Sistema de gestão financeira pessoal: contas, receitas, despesas, transferências, orçamentos, metas e relatórios. React + Node/Express + Sequelize + PostgreSQL + JWT. | [Site](https://myfinance-tawny-beta.vercel.app) · [Código](https://github.com/CaioPortela17/myfinance) · [Briefing](Projetos/MyFinance/myfinance.md) |
+
+A pasta `Projetos/MyFinance` traz o briefing oficial do projeto e o código inicial passado em aula. A versão completa fica no repositório [myfinance](https://github.com/CaioPortela17/myfinance).
+
 ## 📚 Tecnologias
 
 | Já cobertas | Em andamento |
@@ -74,6 +82,14 @@ This is where I keep the **classes, exercises, and projects** from my Full Stack
 5. **Node.js**: modules, npm, file handling, and a REST API
 
 The goal is to document my growth transparently, from basic HTML/CSS to the Node.js back end, and the content grows as I move through the course.
+
+## 🚀 Projects
+
+| Project | Description | Links |
+|---|---|---|
+| **MyFinance** | Personal finance management app: accounts, income, expenses, transfers, budgets, goals, and reports. React + Node/Express + Sequelize + PostgreSQL + JWT. | [Live](https://myfinance-tawny-beta.vercel.app) · [Code](https://github.com/CaioPortela17/myfinance) · [Brief](Projetos/MyFinance/myfinance.md) |
+
+The `Projetos/MyFinance` folder holds the official project brief and the starter code from class. The full version lives in the [myfinance](https://github.com/CaioPortela17/myfinance) repository.
 
 ## 📚 Technologies
 

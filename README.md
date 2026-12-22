@@ -2,7 +2,7 @@
 
 # 🚀 Full Stack Developer — Digital College
 
-Aulas, exercícios e projetos da minha formação em **Desenvolvimento Full Stack** na Digital College (turma **FS37**).
+Aulas e exercícios da minha formação em **Desenvolvimento Full Stack** na Digital College (turma **FS37**).
 
 [![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&labelColor=20232a)](https://developer.mozilla.org/docs/Web/HTML)
 [![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white&labelColor=20232a)](https://developer.mozilla.org/docs/Web/CSS)
@@ -23,7 +23,7 @@ Aulas, exercícios e projetos da minha formação em **Desenvolvimento Full Stac
 
 ## 📖 Sobre o repositório
 
-Aqui ficam as **aulas, exercícios e projetos** que faço na formação Full Stack da Digital College. A ideia é documentar minha evolução de forma transparente, do primeiro HTML até uma API com Node.js e um sistema completo publicado.
+Aqui ficam as **aulas e exercícios** que faço na formação Full Stack da Digital College. A ideia é documentar minha evolução de forma transparente, do primeiro HTML até uma API REST com Node.js.
 
 ## 🗺️ Módulos
 
@@ -37,43 +37,16 @@ Cada módulo tem um README próprio com a lista de aulas, o tema de cada uma e o
 | 4 | [🗄️ Banco de Dados](Aulas/4%20-%20BANCO) | SQL com PostgreSQL: tabelas, foreign keys e JOINs | 1 |
 | 5 | [🟢 Node.js](Aulas/5%20-%20NODE) | Módulos, npm, servidor HTTP e API REST com Express + Sequelize | 2 |
 
-## 🚀 Projeto: MyFinance
-
-<table>
-<tr>
-<td>
-
-**Sistema de gestão financeira pessoal**, projeto da formação.
-
-- 🔐 Login com **JWT**, senha com **bcrypt** e recuperação de senha
-- 🏦 Contas, receitas, despesas e transferências, com saldo calculado pelas movimentações
-- 💳 Cartões de crédito com faturas e compras parceladas
-- 🔂 Lançamentos recorrentes e 🔔 notificações de vencimento
-- 🎯 Metas, 📉 orçamentos por categoria e 📑 relatórios com exportação CSV e PDF
-- 🛡️ Área de administração e 🌙 tema escuro
-
-**Stack:** React + Vite + Tailwind · Node + Express + Sequelize · PostgreSQL
-
-**🔗 [Acessar o site](https://myfinance-tawny-beta.vercel.app)** · [Código](https://github.com/CaioPortela17/myfinance) · [Briefing](Projetos/MyFinance/myfinance.md)
-
-</td>
-</tr>
-</table>
-
-A pasta [`Projetos/MyFinance`](Projetos/MyFinance) guarda o briefing oficial e o código inicial passado em aula. A versão completa fica no repositório [myfinance](https://github.com/CaioPortela17/myfinance).
-
 ## 🗂️ Estrutura
 
 ```
 curso-full-stack/
-├── Aulas/
-│   ├── 1 - HTML E CSS/
-│   ├── 2 - JAVASCRIPT/
-│   ├── 3 - REACT/
-│   ├── 4 - BANCO/
-│   └── 5 - NODE/
-└── Projetos/
-    └── MyFinance/
+└── Aulas/
+    ├── 1 - HTML E CSS/
+    ├── 2 - JAVASCRIPT/
+    ├── 3 - REACT/
+    ├── 4 - BANCO/
+    └── 5 - NODE/
 ```
 
 ## 📚 Tecnologias
@@ -89,7 +62,7 @@ curso-full-stack/
 
 ## 🔄 Atualizações
 
-Este repositório acompanha o curso: novas aulas, exercícios e projetos entram conforme a turma avança.
+Este repositório acompanha o curso: novas aulas e exercícios entram conforme a turma avança.
 
 📌 **Status:** Em andamento 🚧
 
@@ -102,7 +75,7 @@ Este repositório acompanha o curso: novas aulas, exercícios e projetos entram 
 
 # 🚀 Full Stack Developer — Digital College
 
-Classes, exercises, and projects from my **Full Stack Development** program at Digital College (class **FS37**).
+Classes and exercises from my **Full Stack Development** program at Digital College (class **FS37**).
 
 [🇧🇷 Português](#-full-stack-developer--digital-college)&nbsp;&nbsp;|&nbsp;&nbsp;🇺🇸 English
 
@@ -112,7 +85,7 @@ Classes, exercises, and projects from my **Full Stack Development** program at D
 
 ## 📖 About this repository
 
-This is where I keep the **classes, exercises, and projects** from my Full Stack program at Digital College. The goal is to document my growth transparently, from my first HTML page to a Node.js API and a complete, deployed system.
+This is where I keep the **classes and exercises** from my Full Stack program at Digital College. The goal is to document my growth transparently, from my first HTML page to a REST API with Node.js.
 
 ## 🗺️ Modules
 
@@ -125,31 +98,6 @@ Each module has its own README listing every class, its topic, and links to the 
 | 3 | [⚛️ React](Aulas/3%20-%20REACT) | Components, props, hooks, API consumption, React Router, and PrimeReact | 6 |
 | 4 | [🗄️ Databases](Aulas/4%20-%20BANCO) | SQL with PostgreSQL: tables, foreign keys, and JOINs | 1 |
 | 5 | [🟢 Node.js](Aulas/5%20-%20NODE) | Modules, npm, an HTTP server, and a REST API with Express + Sequelize | 2 |
-
-## 🚀 Project: MyFinance
-
-<table>
-<tr>
-<td>
-
-**Personal finance management system**, a project from the program.
-
-- 🔐 **JWT** login, **bcrypt** passwords, and password recovery
-- 🏦 Accounts, income, expenses, and transfers, with balances calculated from movements
-- 💳 Credit cards with statements and installment purchases
-- 🔂 Recurring entries and 🔔 due-date notifications
-- 🎯 Goals, 📉 budgets per category, and 📑 reports with CSV and PDF export
-- 🛡️ Admin area and 🌙 dark mode
-
-**Stack:** React + Vite + Tailwind · Node + Express + Sequelize · PostgreSQL
-
-**🔗 [Open the app](https://myfinance-tawny-beta.vercel.app)** · [Code](https://github.com/CaioPortela17/myfinance) · [Brief](Projetos/MyFinance/myfinance.md)
-
-</td>
-</tr>
-</table>
-
-The [`Projetos/MyFinance`](Projetos/MyFinance) folder holds the official project brief and the starter code from class. The full version lives in the [myfinance](https://github.com/CaioPortela17/myfinance) repository.
 
 ## 📚 Technologies
 
@@ -164,6 +112,6 @@ The [`Projetos/MyFinance`](Projetos/MyFinance) folder holds the official project
 
 ## 🔄 Updates
 
-This repository follows the course: new classes, exercises, and projects are added as the class moves forward.
+This repository follows the course: new classes and exercises are added as the class moves forward.
 
 📌 **Status:** In progress 🚧

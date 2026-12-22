@@ -78,14 +78,14 @@ curso-full-stack/
 
 ## 📚 Tecnologias
 
-| Já cobertas | Em andamento |
-|---|---|
-| HTML, CSS e Tailwind | Node.js |
-| JavaScript e consumo de APIs | |
-| Git e GitHub | |
-| React (hooks, React Router, PrimeReact) | |
-| Banco de Dados (SQL / PostgreSQL) | |
-| API REST com Express + Sequelize (no MyFinance) | |
+| Já cobertas |
+|---|
+| HTML, CSS e Tailwind |
+| JavaScript e consumo de APIs |
+| Git e GitHub |
+| React (hooks, React Router, PrimeReact) |
+| Banco de Dados (SQL / PostgreSQL) |
+| Node.js e API REST com Express + Sequelize |
 
 ## 🔄 Atualizações
 
@@ -153,14 +153,14 @@ The [`Projetos/MyFinance`](Projetos/MyFinance) folder holds the official project
 
 ## 📚 Technologies
 
-| Covered | In progress |
-|---|---|
-| HTML, CSS, and Tailwind | Node.js |
-| JavaScript and API consumption | |
-| Git and GitHub | |
-| React (hooks, React Router, PrimeReact) | |
-| Databases (SQL / PostgreSQL) | |
-| REST API with Express + Sequelize (in MyFinance) | |
+| Covered |
+|---|
+| HTML, CSS, and Tailwind |
+| JavaScript and API consumption |
+| Git and GitHub |
+| React (hooks, React Router, PrimeReact) |
+| Databases (SQL / PostgreSQL) |
+| Node.js and REST APIs with Express + Sequelize |
 
 ## 🔄 Updates
 
